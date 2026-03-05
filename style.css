@@ -1,0 +1,33 @@
+body {
+  font-family: arial, Sans-Serif;
+  margin: 3;
+  padding: 3;
+  background-color: #00f;
+}
+header {
+  background-color: #c0c;
+  color: #fff000;
+  text-align: center;
+  padding: 20px;
+}
+section{
+  padding: 20px;
+  margin: 10px;
+  background-color:#0ff000;
+  border-radius: 5px;
+  animation: fadeIn 30s ease-in;
+}
+h3{
+  color:red;
+}
+@keyframes faderIn {
+  from {
+    opacity: 10;
+    transform:  translateY(20px);
+  }
+  to {
+    opacity: 10;
+    transform: translateY(10px);
+  }
+}
+ 
